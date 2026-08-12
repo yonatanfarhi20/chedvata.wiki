@@ -29,6 +29,44 @@
 
 * resetPasswordToken (String) / resetPasswordExpires (Date) - שדות לניהול תהליך שכחתי סיסמה.
 
+## 2. ממשק התקשורת (API Endpoints)
+כל הראוטים יחזירו תשובות בפורמט JSON ויכללו טיפול בשגיאות (קוד 400/500).
 
+* התחברות והרשמה:
+
+  * POST /api/auth/register - מקבל את שדות ההרשמה, יוצר משתמש בסטטוס pending_email_verification, שולח מייל עם קישור אימות.
+
+  * GET /api/auth/verify-email/:token - מאמת את המייל, מעביר את הסטטוס ל-pending_admin_approval.
+
+  * POST /api/auth/login - מקבל מייל וסיסמה. מוודא סטטוס active. מחזיר אסימון גישה (JWT Token).
+
+* שחזור סיסמה:
+
+  * POST /api/auth/forgot-password - מקבל מייל, מייצר טוקן זמני ושולח למייל.
+
+  * POST /api/auth/reset-password/:token - מקבל סיסמה חדשה ומעדכן במסד הנתונים.
+
+* ניהול משתמשים (דורש הרשאת senior_management):
+
+  * GET /api/admin/users/pending - מחזיר רשימה של כל התלמידים בסטטוס pending_admin_approval.
+
+  * PUT /api/admin/users/:id/approve - מעביר סטטוס ל-active ושולח מייל אישור לתלמיד.
+
+  * DELETE /api/admin/users/:id/reject - מוחק את המשתמש ושולח מייל דחייה.
+
+## 3. משימות מתוזמנות ברקע (Cron Jobs)
+יופעלו בשרת (Node.js) תהליכים אוטומטיים לשמירה על נקיון מסד הנתונים:
+
+* מנקה אימותי מייל (ירוץ פעם בשעה):
+
+  * יאתר משתמשים בסטטוס pending_email_verification שדה ה-createdAt שלהם קטן מהזמן הנוכחי פחות 12 שעות.
+
+  * פעולה: מחיקת הרשומה משליחת מייל: "זמן אימות החשבון פג".
+
+* מנקה ממתינים להנהלה (ירוץ פעם ביום בחצות):
+
+  * יאתר משתמשים בסטטוס pending_admin_approval שדה ה-createdAt שלהם קטן מהזמן הנוכחי פחות 7 ימים.
+
+  * פעולה: מחיקת הרשומה ושליחת מייל: "בקשת ההרשמה פגה כיוון שלא אושרה בזמן".
 
 </div>
