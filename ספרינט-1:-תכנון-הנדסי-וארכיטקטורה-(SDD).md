@@ -5,7 +5,9 @@
 ## 1. תכנון מסד הנתונים (MongoDB Schema - מודל User)
 הטבלה תשמור את כל פרטי המשתמש, כולל ניהול הרשאות וסטטוס הרשמה.
 
-* username (String, Required) - שם מלא.
+* firstName (String, Required) - שם פרטי.
+
+* lastName (String, Required) - שם משפחה.
 
 * idNumber (String, Required, Unique) - תעודת זהות.
 
@@ -17,7 +19,7 @@
 
 * password (String, Required) - סיסמה (תישמר מוצפנת באמצעות bcrypt).
 
-* role (String, Enum) - הרשאת המשתמש. ערכים אפשריים: ['student', 'rabbi', 'senior_management']. (ברירת מחדל: student).
+* role (String, Enum) - הרשאת המשתמש. ערכים אפשריים: ['student', 'rabbi', 'mashgiach', 'rosh_yeshiva']. (ברירת מחדל: student).
 
 * classId (ObjectId, Optional) - מזהה כיתה/שיעור (רלוונטי לתלמיד ולרב כיתה, כדי להגביל גישה).
 
