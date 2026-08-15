@@ -1,16 +1,80 @@
-<html><head></head><body><div _ngcontent-ng-c2074116770="" inline-copy-host="" class="markdown markdown-main-panel md-content enable-luminous-fast-follows enable-updated-hr-color" id="model-response-message-contentr_b87a396a9f668be9" aria-busy="false" aria-live="polite" dir="rtl" style="--animation-duration: 400ms; --fade-animation-function: ease-out; animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: rtl; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; flex-direction: column; float: none; gap: 0px; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 3px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rule: 3px rgb(31, 31, 31); rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><div style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: rtl; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; flex-direction: row; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 3px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rule: 3px rgb(31, 31, 31); rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; margin-top: 0px !important; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">הבנתי את הבעיה. לפעמים ה-Wiki של GitHub לא מרנדר (מציג) נכון טבלאות Markdown אם הן עטופות בתגיות HTML של יישור לימין (<code data-path-to-node="0" data-index-in-node="118" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgb(242, 240, 240); border: 0px rgba(0, 0, 0, 0.55); inset: auto; clear: none; clip: auto; color: rgba(0, 0, 0, 0.55); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: rtl; display: inline-block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; flex-direction: row; float: none; font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-weight: normal; font-stretch: normal; font-size: 15px; line-height: 1.15 !important; font-family: &quot;Google Sans Text&quot;, sans-serif !important; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgba(0, 0, 0, 0.55) none 3px; overlay: none; padding: 4px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rule: 3px rgba(0, 0, 0, 0.55); rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1;">&lt;div&gt;</code>).</div><br><div style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: rtl; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; flex-direction: row; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 3px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rule: 3px rgb(31, 31, 31); rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; margin-top: 0px !important; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">הנה הטבלה בפורמט Markdown נקי לחלוטין, ללא תגיות נוספות. פשוט העתק את הקוד הבא כמו שהוא:</div><br><h1 data-path-to-node="2" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: rtl; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; flex-direction: row; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 3px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rule: 3px rgb(31, 31, 31); rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important;">ספרינט 2: תכנון בדיקות תוכנה (QA) - ממשק ניהול מרכזי</h1><div class="horizontal-scroll-wrapper" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: rtl; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; flex-direction: row; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 3px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rule: 3px rgb(31, 31, 31); rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">
-מס' | נושא | תיאור הבדיקה | תוצאה מצופה
--- | -- | -- | --
-1 | נוכחות | המנהל פותח את מסך הנוכחות עבור שיעור ספציפי. | כלל התלמידים מופיעים ברשימה עם סימון ברירת מחדל של "נוכח".
-2 | נוכחות | המנהל מסמן תלמיד כ"נעדר" ושומר את הנתונים. | בקשת POST נשלחת לשרת, הנתונים נשמרים במסד הנתונים ומופיעה הודעת הצלחה (Toast).
-3 | טלפונים | המנהל מעדכן סטטוס של תלמיד ל"הופקד" (Toggle). | הסטטוס מתעדכן במסד הנתונים בזמן אמת, ושעת ההפקדה נשמרת.
-4 | טלפונים | בדיקת מערכת ההתרעות: תלמיד לא הפקיד טלפון ושעת היעד חלפה. | המערכת מזהה את העיכוב ומציגה התרעה ויזואלית בולטת (למשל מסגרת אדומה) סביב שם התלמיד.
-5 | חופשות (מנהל) | המנהל מוסיף ימי חופשה יזומים לתלמיד ספציפי. | ימי החופשה נשמרים ב-DB, והמערכת שולחת אוטומטית הודעת התראה לתלמיד על כך.
-6 | הודעות (מנהל) | המנהל שולח הודעה ממוקדת לתלמיד בודד או לכיתה שלמה. | ההודעה נשמרת ב-DB עם סטטוס קריאה false, ונשלחת התראה למכשיר של התלמיד/ים.
-7 | הודעות (תלמיד) | כניסה של תלמיד לתיבת הדואר שלו כדי לצפות בהודעה שהתקבלה. | ההודעה מוצגת כראוי, הממשק הוא לקריאה בלבד (ללא אפשרות מענה), וסטטוס הקריאה ב-DB מתעדכן ל-true.
-8 | חיפוש שגיאות | המנהל מחפש שם של תלמיד שאינו קיים במאגר הנתונים בתיבת החיפוש. | המערכת לא קורסת ולא מציגה דף ריק; מופיעה הודעה ברורה: "תלמיד זה אינו מופיע במערכת".
-9 | מניעת מחיקה | המנהל לוחץ על כפתור מחיקה של דיווח (למשל ביטול נוכחות או הסרת חופשה). | המערכת מונעת מחיקה מיידית ומקפיצה חלונית אזהרה (Modal) הדורשת אישור אקטיבי.
-10 | מניעת מחיקה | המנהל מאשר באופן אקטיבי את פעולת המחיקה בחלונית הקופצת. | הרשומה נמחקת סופית ממסד הנתונים והתצוגה מתעדכנת.
-11 | אבטחה (Roles) | משתמש עם הרשאת student מנסה לשלוח בקשת API לראוט של עדכון נוכחות. | השרת חוסם את הבקשה (שגיאה 403 Forbidden) בשל חוסר הרשאות מתאימות.
+<h1>ספרינט 2: תכנון בדיקות תוכנה (QA) - ממשק ניהול מרכזי</h1>
 
-</div></div></body></html>
+<table dir="rtl" width="100%">
+  <thead>
+    <tr>
+      <th width="5%">מס'</th>
+      <th width="15%">נושא</th>
+      <th width="40%">תיאור הבדיקה</th>
+      <th width="40%">תוצאה מצופה</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1</strong></td>
+      <td>נוכחות</td>
+      <td>המנהל פותח את מסך הנוכחות עבור שיעור ספציפי.</td>
+      <td>כלל התלמידים מופיעים ברשימה עם סימון ברירת מחדל של "נוכח".</td>
+    </tr>
+    <tr>
+      <td><strong>2</strong></td>
+      <td>נוכחות</td>
+      <td>המנהל מסמן תלמיד כ"נעדר" ושומר את הנתונים.</td>
+      <td>בקשת POST נשלחת לשרת, הנתונים נשמרים במסד הנתונים ומופיעה הודעת הצלחה (Toast).</td>
+    </tr>
+    <tr>
+      <td><strong>3</strong></td>
+      <td>טלפונים</td>
+      <td>המנהל מעדכן סטטוס של תלמיד ל"הופקד" (Toggle).</td>
+      <td>הסטטוס מתעדכן במסד הנתונים בזמן אמת, ושעת ההפקדה נשמרת.</td>
+    </tr>
+    <tr>
+      <td><strong>4</strong></td>
+      <td>טלפונים</td>
+      <td>בדיקת מערכת ההתרעות: תלמיד לא הפקיד טלפון ושעת היעד חלפה.</td>
+      <td>המערכת מזהה את העיכוב ומציגה התרעה ויזואלית בולטת (למשל מסגרת אדומה) סביב שם התלמיד[cite: 1].</td>
+    </tr>
+    <tr>
+      <td><strong>5</strong></td>
+      <td>חופשות (מנהל)</td>
+      <td>המנהל מוסיף ימי חופשה יזומים לתלמיד ספציפי.</td>
+      <td>ימי החופשה נשמרים ב-DB, והמערכת שולחת אוטומטית הודעת התראה לתלמיד על כך[cite: 1].</td>
+    </tr>
+    <tr>
+      <td><strong>6</strong></td>
+      <td>הודעות (מנהל)</td>
+      <td>המנהל שולח הודעה ממוקדת לתלמיד בודד או לכיתה שלמה.</td>
+      <td>ההודעה נשמרת ב-DB עם סטטוס קריאה false, ונשלחת התראה למכשיר של התלמיד/ים[cite: 1].</td>
+    </tr>
+    <tr>
+      <td><strong>7</strong></td>
+      <td>הודעות (תלמיד)</td>
+      <td>כניסה של תלמיד לתיבת הדואר שלו כדי לצפות בהודעה שהתקבלה.</td>
+      <td>ההודעה מוצגת כראוי, הממשק הוא לקריאה בלבד (ללא אפשרות מענה)[cite: 1], וסטטוס הקריאה ב-DB מתעדכן ל-true.</td>
+    </tr>
+    <tr>
+      <td><strong>8</strong></td>
+      <td>חיפוש שגיאות</td>
+      <td>המנהל מחפש שם של תלמיד שאינו קיים במאגר הנתונים בתיבת החיפוש.</td>
+      <td>המערכת לא קורסת ולא מציגה דף ריק; מופיעה הודעה ברורה: "תלמיד זה אינו מופיע במערכת"[cite: 1].</td>
+    </tr>
+    <tr>
+      <td><strong>9</strong></td>
+      <td>מניעת מחיקה</td>
+      <td>המנהל לוחץ על כפתור מחיקה של דיווח (למשל ביטול נוכחות או הסרת חופשה).</td>
+      <td>המערכת מונעת מחיקה מיידית ומקפיצה חלונית אזהרה (Modal) הדורשת אישור אקטיבי[cite: 1].</td>
+    </tr>
+    <tr>
+      <td><strong>10</strong></td>
+      <td>מניעת מחיקה</td>
+      <td>המנהל מאשר באופן אקטיבי את פעולת המחיקה בחלונית הקופצת.</td>
+      <td>הרשומה נמחקת סופית ממסד הנתונים והתצוגה מתעדכנת[cite: 1].</td>
+    </tr>
+    <tr>
+      <td><strong>11</strong></td>
+      <td>אבטחה (Roles)</td>
+      <td>משתמש עם הרשאת student מנסה לשלוח בקשת API לראוט של עדכון נוכחות.</td>
+      <td>השרת חוסם את הבקשה (שגיאה 403 Forbidden) בשל חוסר הרשאות מתאימות.</td>
+    </tr>
+  </tbody>
+</table>
