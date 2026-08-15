@@ -13,7 +13,7 @@
 * status (String, Enum) - מצב נוכחות: ['present', 'absent', 'late', 'on_leave'].
 * reportedBy (ObjectId, Ref: 'User') - מזהה איש הצוות שדיווח.
 
-## מודל חופשות (Leave)
+### מודל חופשות (Leave)
 מעקב וניהול דינמי אחר חופשות התלמיד.  
 * studentId (ObjectId, Ref: 'User', Required) - מזהה התלמיד.
 * startDate (Date, Required) - תאריך תחילת חופשה.
@@ -21,7 +21,7 @@
 * reason (String) - סיבת החופשה או הערת הנהלה.
 * addedByAdmin (Boolean, Default: true) - מציין שהחופשה הוזנה באופן יזום על ידי המנהל.  
 
-##  מודל הודעות (Message)
+###  מודל הודעות (Message)
 מאפשר תקשורת ממוקדת וישירה.  
 * senderId (ObjectId, Ref: 'User', Required) - מזהה השולח (מנהל/רב).
 * recipientId (ObjectId, Ref: 'User', Optional) - מזהה הנמען (תלמיד בודד).
@@ -29,6 +29,15 @@
 * subject (String, Required) - נושא ההודעה.
 * content (String, Required) - תוכן ההודעה.
 * isRead (Boolean, Default: false) - חיווי קריאה לתיבת הדואר של התלמיד.  
+
+### מודל הפקדת טלפונים (Phone Deposit Log)
+תיעוד ושמירת היסטוריית הפקדות יומיות ולא רק החלפת סטטוס זמני.
+* studentId (ObjectId, Ref: 'User', Required) - מזהה התלמיד.
+* date (Date, Required) - תאריך ההפקדה (מנורמל ללא שעות כדי לאפשר חיפוש יומי נוח).
+* isDeposited (Boolean, Default: false) - מצב ההפקדה הנוכחי.
+* depositTime (Date) - חותמת זמן מדויקת (Timestamp) של רגע ההפקדה בפועל.
+* reportedBy (ObjectId, Ref: 'User') - המנהל שתיעד את ההפקדה (לצורכי בקרה).
+
 
 ## 2. ממשק התקשורת (API Endpoints)
 כל הראוטים המפורטים כאן יעטפו ב-Middleware של ספרינט 1 (אימות JWT ובדיקת הרשאות תפקיד, כגון rabbi, mashgiach).
@@ -45,6 +54,8 @@
   * GET /api/admin/users/search?name={query} - הראוט יבדוק האם המשתמש קיים במסד הנתונים:\
     * נמצא: יחזיר את פרטי המשתמש.
     * לא נמצא: במקום להחזיר שגיאת שרת או רשימה ריקה, יחזיר השרת אובייקט JSON מדויק עם קוד 404: { error: "תלמיד זה אינו מופיע במערכת" }, אשר יוצג למנהל במסך.  
+
+
 
 ## 3. ארכיטקטורה ולוגיקה עסקית (Business Logic)
 * חישובי רקע להתרעות: בלוגיקת השרת של שליפת נתוני הטלפונים, תופעל פונקציית עזר (Helper) שתשווה בין השעה הנוכחית לבין שעת יעד ההפקדה שהוגדרה בישיבה. במידה ו-isDeposited עומד על false והשעה עברה, יתווסף לתשובה דגל (Flag) להדלקת התרעה חזותית אצל המנהל.
